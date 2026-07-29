@@ -1,0 +1,2091 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO LOCAL BETIM -->
+  <title>Formigueiro — Embalagens, Confeitaria, Doces & Festas em Betim - MG</title>
+  <meta name="description" content="A maior loja de embalagens, produtos de confeitaria, doces, descartáveis e artigos para festas em Betim - MG. Atendimento especializado, atacado e varejo com preço justo.">
+  <meta name="keywords" content="embalagens em Betim, loja de embalagens Betim, artigos para festa Betim, doces Betim, embalagens delivery Betim, confeitaria Betim, descartáveis Betim, caixas para bolo Betim, sacolas Betim">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.formigueiroembalagens.com.br/">
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="Formigueiro — Embalagens, Confeitaria & Artigos para Festas em Betim">
+  <meta property="og:description" content="Referência em Betim - MG. A maior variedade de embalagens para delivery, doces, descartáveis e artigos para festas com preço justo e atendimento consultivo.">
+  <meta property="og:url" content="https://www.formigueiroembalagens.com.br/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Formigueiro Embalagens">
+
+  <!-- SCHEMA.ORG -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "Formigueiro Embalagens e Festas",
+    "description": "Loja física referência em embalagens, confeitaria, doces, descartáveis e artigos para festas em Betim - MG.",
+    "url": "https://www.formigueiroembalagens.com.br",
+    "telephone": "+55-31-3531-0000",
+    "email": "contato@formigueiroembalagens.com.br",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Governador Valadares, 450",
+      "addressLocality": "Betim",
+      "addressRegion": "MG",
+      "postalCode": "32600-000",
+      "addressCountry": "BR"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "18:30" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "14:00" }
+    ],
+    "priceRange": "$$",
+    "areaServed": ["Betim","Contagem","Ibirité","Belo Horizonte","Igarapé"],
+    "sameAs": [
+      "https://instagram.com/formigueiroembalagens",
+      "https://facebook.com/formigueiroembalagens"
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    /* ===============================================================
+       DESIGN SYSTEM — FORMIGUEIRO
+       Identidade: Varejo profissional · Vermelho dominante · Catálogo
+       =============================================================== */
+
+    /* RESET */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      /* Cores oficiais do Design System */
+      --red-primary:     #C8102E;
+      --red-dark:        #9B0B22;
+      --red-light:       #FCE8EC;
+      --white:           #FFFFFF;
+      --off-white:       #FAFAFA;
+      --text-main:       #1A1A1A;
+      --text-muted:      #555555;
+      --text-light:      #888888;
+      --border-light:    #E5E5E5;
+
+      /* Fontes */
+      --font-display:    'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-body:       'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+      /* Container */
+      --container:       1200px;
+
+      /* Transições */
+      --ease:            cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      --transition:      0.3s var(--ease);
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      font-family: var(--font-body);
+      font-size: 1rem;
+      line-height: 1.6;
+      color: var(--text-main);
+      background: var(--white);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: inherit; text-decoration: none; }
+    ul { list-style: none; }
+
+    .container {
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* ===============================================================
+       HEADER — Vermelho dominante, fixo
+       =============================================================== */
+    .header {
+      position: fixed;
+      top: 0; left: 0; width: 100%;
+      z-index: 1000;
+      padding: 1rem 0;
+      background: var(--red-primary);
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      transition: padding var(--transition);
+    }
+    .header--scrolled {
+      padding: 0.6rem 0;
+    }
+
+    .header__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .header__logo {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--white);
+    }
+    .header__logo svg {
+      width: 28px;
+      height: 28px;
+      color: var(--white);
+    }
+    .header__logo span {
+      color: rgba(255,255,255,0.55);
+    }
+
+    .header__nav {
+      display: flex;
+      align-items: center;
+      gap: 2.25rem;
+    }
+    .header__nav a {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: rgba(255,255,255,0.8);
+      transition: color var(--transition);
+    }
+    .header__nav a:hover {
+      color: var(--white);
+    }
+
+    .header__cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--white);
+      color: var(--red-primary) !important;
+      font-weight: 700;
+      font-size: 0.8125rem;
+      padding: 0.6rem 1.25rem;
+      border-radius: 4px;
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+    .header__cta:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      color: var(--red-dark) !important;
+    }
+
+    .hamburger {
+      display: none;
+      background: none;
+      border: 0;
+      cursor: pointer;
+      flex-direction: column;
+      gap: 5px;
+      padding: 0.5rem;
+      z-index: 1001;
+    }
+    .hamburger span {
+      width: 24px;
+      height: 2px;
+      background: var(--white);
+      border-radius: 2px;
+      transition: var(--transition);
+    }
+
+    /* ===============================================================
+       PLACEHOLDERS — Assets visuais inline (sem dependência externa)
+       =============================================================== */
+    .ph {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .ph--red { background: var(--red-primary); }
+    .ph--dark-red { background: var(--red-dark); }
+    .ph--light-red { background: var(--red-light); }
+    .ph--warm { background: #F5F0EB; }
+    .ph--off-white { background: var(--off-white); }
+
+    .ph svg {
+      width: 56px;
+      height: 56px;
+    }
+    .ph--red svg,
+    .ph--dark-red svg {
+      color: rgba(255,255,255,0.15);
+    }
+    .ph--light-red svg {
+      color: rgba(200,16,46,0.2);
+    }
+    .ph--warm svg,
+    .ph--off-white svg {
+      color: rgba(200,16,46,0.12);
+    }
+
+    .ph span {
+      font-family: var(--font-display);
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+    .ph--red span,
+    .ph--dark-red span {
+      color: rgba(255,255,255,0.3);
+    }
+    .ph--light-red span {
+      color: var(--red-primary);
+      opacity: 0.5;
+    }
+    .ph--warm span,
+    .ph--off-white span {
+      color: var(--text-light);
+    }
+
+    /* Ant icon SVG reutilizável */
+    .ph-ant {
+      width: 56px;
+      height: 56px;
+    }
+
+    /* ===============================================================
+       CARROSSEL / GALERIA — Fotos reais da loja (proporção original)
+       =============================================================== */
+    .carousel {
+      max-width: 1040px;
+      margin: 2rem auto 0;
+      position: relative;
+    }
+
+    .carousel__viewport {
+      position: relative;
+      overflow: hidden;
+      padding: 0.25rem 0;
+    }
+
+    .carousel__track {
+      display: flex;
+      gap: 1.5rem;
+      transition: transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      will-change: transform;
+    }
+
+    .carousel__slide {
+      flex: 0 0 auto;
+      width: calc((100% - 3rem) / 3);
+      aspect-ratio: 600 / 854;
+      overflow: hidden;
+      border-radius: 4px;
+      opacity: 0.45;
+      transition: opacity 0.4s ease, box-shadow 0.4s ease;
+      background: var(--off-white);
+      position: relative;
+    }
+    .carousel__slide.is-center {
+      opacity: 1;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+    }
+
+    .carousel__slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      pointer-events: none;
+      user-select: none;
+    }
+
+    .carousel__btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 2;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--red-primary);
+      color: var(--white);
+      border: 0;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: opacity 0.3s ease, transform 0.3s ease;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+    .carousel:hover .carousel__btn {
+      opacity: 0.9;
+    }
+    .carousel__btn:hover {
+      opacity: 1 !important;
+      transform: translateY(-50%) scale(1.05);
+    }
+    .carousel__btn:active {
+      transform: translateY(-50%) scale(0.95);
+    }
+
+    .carousel__btn--prev {
+      left: -22px;
+    }
+    .carousel__btn--next {
+      right: -22px;
+    }
+
+    .carousel__dots {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      padding-top: 1.5rem;
+    }
+
+    .carousel__dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      border: 2px solid var(--red-primary);
+      background: transparent;
+      cursor: pointer;
+      padding: 0;
+      transition: background 0.3s ease;
+    }
+    .carousel__dot.is-active {
+      background: var(--red-primary);
+    }
+
+    /* ===============================================================
+       HERO — Impacto total, variedade em destaque
+       =============================================================== */
+    .hero {
+      padding: 9rem 0 5rem;
+      background: var(--red-primary);
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Padrão da logo repetido no fundo */
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: url('logo.png');
+      background-size: 100px 100px;
+      background-repeat: repeat;
+      opacity: 0.06;
+      pointer-events: none;
+    }
+
+    .hero__inner {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+
+    .hero__tag {
+      display: inline-block;
+      background: rgba(255,255,255,0.12);
+      color: var(--white);
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      padding: 0.4rem 1rem;
+      border-radius: 4px;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero__title {
+      font-family: var(--font-display);
+      font-size: clamp(2.8rem, 6vw, 4.5rem);
+      font-weight: 800;
+      line-height: 1.05;
+      letter-spacing: -0.04em;
+      color: var(--white);
+    }
+    .hero__title em {
+      font-style: normal;
+      color: rgba(255,255,255,0.7);
+      display: block;
+      font-weight: 700;
+    }
+
+    .hero__desc {
+      font-size: 1.125rem;
+      line-height: 1.7;
+      color: rgba(255,255,255,0.8);
+      margin: 1.5rem 0 2.5rem;
+      max-width: 520px;
+    }
+
+    .hero__actions {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .hero__btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      background: var(--white);
+      color: var(--red-primary);
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 1rem 2.25rem;
+      border-radius: 4px;
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+    .hero__btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+    }
+
+    .hero__btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--white);
+      font-weight: 600;
+      font-size: 0.9375rem;
+      padding: 1rem 1.75rem;
+      border: 2px solid rgba(255,255,255,0.3);
+      border-radius: 4px;
+      transition: background var(--transition), border-color var(--transition);
+    }
+    .hero__btn-secondary:hover {
+      background: rgba(255,255,255,0.1);
+      border-color: rgba(255,255,255,0.5);
+    }
+
+    /* Hero — lado direito (collage de produtos) */
+    .hero__media {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+    .hero__media-item {
+      position: relative;
+      overflow: hidden;
+      border-radius: 6px;
+      aspect-ratio: 3 / 4;
+      background: rgba(0,0,0,0.15);
+    }
+    .hero__media-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s var(--ease);
+    }
+    .hero__media-item:hover img {
+      transform: scale(1.05);
+    }
+
+    /* Stats bar — logo abaixo do hero */
+    .hero-stats {
+      background: var(--red-dark);
+      padding: 2rem 0;
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+    .hero-stats__grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 2rem;
+    }
+    .hero-stats__item {
+      text-align: center;
+      color: var(--white);
+    }
+    .hero-stats__value {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      font-weight: 800;
+      line-height: 1;
+      letter-spacing: -0.02em;
+    }
+    .hero-stats__label {
+      font-size: 0.8125rem;
+      color: rgba(255,255,255,0.65);
+      margin-top: 0.35rem;
+      font-weight: 500;
+    }
+
+    /* ===============================================================
+       SEÇÕES — Padrão consistente
+       =============================================================== */
+    .section {
+      padding: 6rem 0;
+    }
+    .section--defer,
+    .hero-stats,
+    .numbers,
+    .cta-final,
+    .footer {
+      content-visibility: auto;
+      contain-intrinsic-size: 800px;
+    }
+    .section--white { background: var(--white); }
+    .section--off-white { background: var(--off-white); }
+    .section--light-red { background: var(--red-light); }
+
+    .section__label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--red-primary);
+      margin-bottom: 0.75rem;
+    }
+    .section__label::before {
+      content: '';
+      width: 1.5rem;
+      height: 2px;
+      background: var(--red-primary);
+    }
+
+    .section__title {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      color: var(--text-main);
+      margin-bottom: 0.75rem;
+    }
+    .section__title--light { color: var(--white); }
+
+    .section__sub {
+      font-size: 1.0625rem;
+      color: var(--text-muted);
+      max-width: 600px;
+      line-height: 1.65;
+    }
+    .section__sub--light { color: rgba(255,255,255,0.7); }
+
+    /* ===============================================================
+       CATEGORIAS — Blocos visuais com imagem de fundo
+       =============================================================== */
+    .categories__grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      margin-top: 3rem;
+    }
+
+    .category-block {
+      position: relative;
+      overflow: hidden;
+      aspect-ratio: 4 / 5;
+      background: var(--border-light);
+      cursor: pointer;
+    }
+    .category-block img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s var(--ease);
+    }
+    .category-block:hover img {
+      transform: scale(1.06);
+    }
+
+    .category-block__overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(0deg, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.1) 60%, rgba(0,0,0,0.05) 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 2rem;
+      transition: background 0.4s var(--ease);
+    }
+    .category-block:hover .category-block__overlay {
+      background: linear-gradient(0deg, rgba(200,16,46,0.85) 0%, rgba(200,16,46,0.3) 70%, rgba(200,16,46,0.1) 100%);
+    }
+
+    .category-block__number {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: rgba(255,255,255,0.5);
+      letter-spacing: 0.08em;
+      margin-bottom: 0.5rem;
+    }
+    .category-block__title {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.2;
+      margin-bottom: 0.4rem;
+    }
+    .category-block__desc {
+      font-size: 0.875rem;
+      color: rgba(255,255,255,0.75);
+      line-height: 1.5;
+      transform: translateY(6px);
+      opacity: 0;
+      transition: opacity 0.3s var(--ease), transform 0.3s var(--ease);
+    }
+    .category-block:hover .category-block__desc {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ===============================================================
+       PRODUTOS — Estilo catálogo
+       =============================================================== */
+    .products__grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.5rem;
+      margin-top: 3rem;
+    }
+
+    .catalog-card {
+      background: var(--white);
+      border: 1px solid var(--border-light);
+      transition: transform var(--transition), box-shadow var(--transition);
+      cursor: pointer;
+    }
+    .catalog-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 32px rgba(0,0,0,0.06);
+    }
+
+    .catalog-card__image {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1;
+      overflow: hidden;
+      background: #F5F5F5;
+    }
+    .catalog-card__image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s var(--ease);
+    }
+    .catalog-card:hover .catalog-card__image img {
+      transform: scale(1.06);
+    }
+
+    .catalog-card__tag {
+      position: absolute;
+      top: 1rem;
+      left: 1rem;
+      background: var(--red-primary);
+      color: var(--white);
+      font-size: 0.6875rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 0.3rem 0.75rem;
+      border-radius: 3px;
+    }
+
+    .catalog-card__body {
+      padding: 1.25rem 1.25rem 1.5rem;
+    }
+
+    .catalog-card__title {
+      font-family: var(--font-display);
+      font-size: 1.0625rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 0.35rem;
+    }
+
+    .catalog-card__desc {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+      margin-bottom: 1rem;
+    }
+
+    .catalog-card__action {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.8125rem;
+      font-weight: 700;
+      color: var(--red-primary);
+      transition: gap var(--transition);
+    }
+    .catalog-card:hover .catalog-card__action {
+      gap: 0.75rem;
+    }
+
+    /* ===============================================================
+       NÚMEROS — Barra de confiança (fundo vermelho)
+       =============================================================== */
+    .numbers {
+      background: var(--red-primary);
+      padding: 5rem 0;
+    }
+    .numbers__grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 2rem;
+      text-align: center;
+    }
+    .numbers__value {
+      font-family: var(--font-display);
+      font-size: 3rem;
+      font-weight: 800;
+      color: var(--white);
+      letter-spacing: -0.03em;
+      line-height: 1;
+    }
+    .numbers__value small {
+      font-size: 1.5rem;
+      opacity: 0.6;
+      font-weight: 600;
+    }
+    .numbers__label {
+      font-size: 0.875rem;
+      color: rgba(255,255,255,0.7);
+      margin-top: 0.5rem;
+      font-weight: 500;
+    }
+
+    /* ===============================================================
+       DIFERENCIAIS — 2x2 com ícones e destaque
+       =============================================================== */
+    .diffs__grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+      margin-top: 3rem;
+    }
+
+    .diff-card {
+      background: var(--white);
+      border: 1px solid var(--border-light);
+      padding: 2.5rem 2rem;
+      position: relative;
+      transition: border-color var(--transition), box-shadow var(--transition);
+    }
+    .diff-card:hover {
+      border-color: var(--red-primary);
+      box-shadow: 0 8px 24px rgba(200,16,46,0.06);
+    }
+
+    .diff-card__num {
+      font-family: var(--font-display);
+      font-size: 0.6875rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--red-primary);
+      margin-bottom: 1rem;
+    }
+
+    .diff-card__title {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 0.5rem;
+    }
+
+    .diff-card__desc {
+      font-size: 0.9375rem;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+
+    .diff-card__icon {
+      position: absolute;
+      bottom: 1.5rem;
+      right: 1.5rem;
+      width: 28px;
+      height: 28px;
+      color: var(--border-light);
+      transition: color var(--transition), transform var(--transition);
+    }
+    .diff-card:hover .diff-card__icon {
+      color: var(--red-primary);
+      transform: rotate(8deg) scale(1.1);
+    }
+
+    /* ===============================================================
+       DEPOIMENTOS
+       =============================================================== */
+    .testimonials__grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      margin-top: 3rem;
+    }
+
+    .testimonial-card {
+      background: var(--white);
+      border: 1px solid var(--border-light);
+      padding: 2.5rem 2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color var(--transition);
+    }
+    .testimonial-card:hover {
+      border-color: var(--red-primary);
+    }
+
+    .testimonial-card__quote {
+      font-size: 1rem;
+      line-height: 1.7;
+      color: var(--text-main);
+      margin-bottom: 2rem;
+    }
+    .testimonial-card__quote::before {
+      content: '"';
+      color: var(--red-primary);
+      font-family: var(--font-display);
+      font-size: 2.5rem;
+      font-weight: 800;
+      line-height: 0;
+      vertical-align: -0.4em;
+      margin-right: 0.15em;
+    }
+
+    .testimonial-card__author {
+      font-family: var(--font-display);
+      font-size: 0.9375rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+    .testimonial-card__role {
+      font-size: 0.75rem;
+      color: var(--text-light);
+      margin-top: 0.15rem;
+    }
+
+    /* ===============================================================
+       LOCALIZAÇÃO
+       =============================================================== */
+    .location__grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+      margin-top: 3rem;
+    }
+
+    .location__list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      margin: 2rem 0 2.5rem;
+    }
+
+    .location__item {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+    }
+    .location__icon {
+      flex-shrink: 0;
+      width: 44px;
+      height: 44px;
+      background: var(--red-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--red-primary);
+      border-radius: 4px;
+    }
+    .location__icon svg {
+      width: 20px;
+      height: 20px;
+    }
+    .location__item-title {
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-light);
+      margin-bottom: 0.2rem;
+    }
+    .location__item-text {
+      font-size: 0.9375rem;
+      font-weight: 500;
+      color: var(--text-main);
+      line-height: 1.5;
+    }
+
+    .location__map {
+      width: 100%;
+      height: 380px;
+      background: var(--border-light);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+    .location__map iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .btn-outline-red {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-weight: 600;
+      font-size: 0.875rem;
+      padding: 0.85rem 1.75rem;
+      border: 2px solid var(--red-primary);
+      color: var(--red-primary);
+      border-radius: 4px;
+      transition: background var(--transition), color var(--transition);
+    }
+    .btn-outline-red:hover {
+      background: var(--red-primary);
+      color: var(--white);
+    }
+
+    /* ===============================================================
+       CTA FINAL — Vermelho forte, conversão
+       =============================================================== */
+    .cta-final {
+      background: var(--red-primary);
+      padding: 6rem 0;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .cta-final::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cellipse cx='16' cy='14' rx='5' ry='3' stroke='%23FFFFFF' stroke-opacity='0.04' stroke-width='1.5'/%3E%3Ccircle cx='10' cy='10.5' r='2.8' stroke='%23FFFFFF' stroke-opacity='0.04' stroke-width='1.5'/%3E%3Ccircle cx='6' cy='7' r='2.2' stroke='%23FFFFFF' stroke-opacity='0.04' stroke-width='1.5'/%3E%3C/svg%3E");
+      background-size: 100px 100px;
+      pointer-events: none;
+    }
+
+    .cta-final__inner {
+      position: relative;
+      z-index: 2;
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    .cta-final__title {
+      font-family: var(--font-display);
+      font-size: clamp(2.25rem, 4.5vw, 3.5rem);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      color: var(--white);
+      margin-bottom: 1rem;
+    }
+
+    .cta-final__desc {
+      font-size: 1.125rem;
+      color: rgba(255,255,255,0.75);
+      margin-bottom: 2.5rem;
+      line-height: 1.65;
+    }
+
+    .cta-final__actions {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .cta-final__btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      background: var(--white);
+      color: var(--red-primary);
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 1.1rem 2.5rem;
+      border-radius: 4px;
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+    .cta-final__btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+    }
+
+    .cta-final__btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--white);
+      font-weight: 600;
+      font-size: 0.9375rem;
+      padding: 1.1rem 2rem;
+      border: 2px solid rgba(255,255,255,0.3);
+      border-radius: 4px;
+      transition: background var(--transition), border-color var(--transition);
+    }
+    .cta-final__btn-outline:hover {
+      background: rgba(255,255,255,0.1);
+      border-color: rgba(255,255,255,0.5);
+    }
+
+    /* ===============================================================
+       FAQ
+       =============================================================== */
+    .faq__list {
+      margin-top: 3rem;
+      border-top: 2px solid var(--border-light);
+    }
+    .faq__item {
+      border-bottom: 1px solid var(--border-light);
+    }
+    .faq__button {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.5rem 0;
+      background: none;
+      border: 0;
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text-main);
+      text-align: left;
+      cursor: pointer;
+      transition: color var(--transition);
+    }
+    .faq__button:hover {
+      color: var(--red-primary);
+    }
+    .faq__icon {
+      font-size: 1.25rem;
+      color: var(--text-light);
+      transition: transform 0.3s var(--ease);
+      font-weight: 300;
+    }
+    .faq__item[open] .faq__icon {
+      transform: rotate(45deg);
+    }
+    .faq__content {
+      padding-bottom: 1.5rem;
+      font-size: 0.9375rem;
+      line-height: 1.7;
+      color: var(--text-muted);
+    }
+
+    /* ===============================================================
+       RODAPÉ
+       =============================================================== */
+    .footer {
+      background: #111;
+      color: rgba(255,255,255,0.5);
+      padding: 4rem 0 2rem;
+      font-size: 0.875rem;
+    }
+    .footer__grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1.25fr;
+      gap: 3rem;
+      margin-bottom: 3rem;
+    }
+
+    .footer__brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: 0.75rem;
+    }
+    .footer__brand svg {
+      width: 24px;
+      height: 24px;
+    }
+    .footer__brand span { color: var(--red-primary); }
+
+    .footer__desc { line-height: 1.6; max-width: 300px; }
+
+    .footer__heading {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: rgba(255,255,255,0.3);
+      margin-bottom: 1rem;
+    }
+
+    .footer__links li { margin-bottom: 0.6rem; }
+    .footer__links a { transition: color var(--transition); }
+    .footer__links a:hover { color: var(--white); }
+
+    .footer__bottom {
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(255,255,255,0.06);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.8125rem;
+    }
+
+    /* ===============================================================
+       WHATSAPP FLUTUANTE — Vermelho (sem verde)
+       =============================================================== */
+    .wa-float {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      z-index: 990;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: var(--red-primary);
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 20px rgba(200,16,46,0.4);
+      transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease);
+    }
+    .wa-float:hover {
+      transform: scale(1.08);
+      box-shadow: 0 6px 28px rgba(200,16,46,0.55);
+    }
+    .wa-float svg {
+      width: 26px;
+      height: 26px;
+    }
+
+    /* ===============================================================
+       RESPONSIVIDADE — Tablet (1024px)
+       =============================================================== */
+    @media (max-width: 1024px) {
+      .hero__inner {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+      }
+      .hero__title { font-size: clamp(2.4rem, 5vw, 3.5rem); }
+      .hero__desc { font-size: 1rem; max-width: 100%; }
+      .hero-stats__grid { grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+      .categories__grid { grid-template-columns: repeat(2, 1fr); }
+      .products__grid { grid-template-columns: repeat(2, 1fr); }
+      .numbers__grid { grid-template-columns: repeat(2, 1fr); gap: 2rem; }
+      .testimonials__grid { grid-template-columns: repeat(2, 1fr); }
+      .footer__grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
+    }
+
+    /* ===============================================================
+       RESPONSIVIDADE — Tablet / Mobile grande (840px)
+       =============================================================== */
+    @media (max-width: 840px) {
+      .header__nav { display: none; }
+      .hamburger { display: flex; }
+
+      .hero { padding: 6rem 0 2.5rem; }
+      .hero__title { font-size: clamp(2rem, 7vw, 2.8rem); }
+      .hero__desc { font-size: 0.9375rem; margin: 1rem 0 1.75rem; }
+      .hero__btn-primary { font-size: 0.875rem; padding: 0.85rem 1.75rem; }
+      .hero__btn-secondary { font-size: 0.8125rem; padding: 0.85rem 1.5rem; }
+
+      .section { padding: 4rem 0; }
+      .section__title { font-size: clamp(1.6rem, 5vw, 2.2rem); }
+      .section__sub { max-width: 100%; }
+
+      .categories__grid { gap: 1rem; }
+      .category-block { aspect-ratio: 3 / 4; }
+
+      .catalog-card__image { aspect-ratio: 4 / 3; }
+      .catalog-card__body { padding: 1rem 1rem 1.25rem; }
+
+      .diffs__grid { grid-template-columns: 1fr; gap: 1rem; }
+
+      .location__grid { grid-template-columns: 1fr; gap: 1.5rem; }
+      .location__map { height: 250px; }
+
+      .numbers__value { font-size: 2.5rem; }
+
+      .testimonial-card { padding: 2rem 1.5rem; }
+
+      .hero__media { gap: 0.75rem; }
+
+      .carousel__slide { width: 100%; }
+      .carousel__btn--prev { left: 0.75rem; }
+      .carousel__btn--next { right: 0.75rem; }
+      .carousel__track { gap: 0; }
+      .carousel { max-width: 100%; }
+    }
+
+    /* ===============================================================
+       RESPONSIVIDADE — Mobile (600px)
+       =============================================================== */
+    @media (max-width: 600px) {
+      .hero__media { gap: 0.625rem; }
+      .hero__media-item { aspect-ratio: 3 / 4; }
+      .container { padding: 0 1.125rem; }
+
+      .hero { padding: 5.5rem 0 2rem; }
+      .hero__title { font-size: clamp(1.6rem, 9vw, 2rem); }
+      .hero__desc { font-size: 0.875rem; margin: 0.75rem 0 1.5rem; }
+      .hero__actions { flex-direction: column; align-items: stretch; }
+      .hero__btn-primary { justify-content: center; padding: 0.9rem 1.5rem; gap: 0.625rem; }
+      .hero__btn-secondary { justify-content: center; text-align: center; padding: 0.85rem 1.5rem; }
+
+      .hero-stats { padding: 1.5rem 0; }
+      .hero-stats__grid { grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+      .hero-stats__value { font-size: 1.5rem; }
+      .hero-stats__label { font-size: 0.75rem; }
+
+      .section { padding: 3rem 0; }
+      .section__label { font-size: 0.6875rem; }
+      .section__title { font-size: clamp(1.4rem, 7vw, 1.8rem); }
+      .section__sub { font-size: 0.875rem; }
+
+      .categories__grid { grid-template-columns: 1fr; gap: 0.875rem; }
+      .category-block { aspect-ratio: 4 / 3; }
+      .category-block__title { font-size: 1.25rem; }
+      .category-block__overlay { padding: 1.25rem; }
+
+      .products__grid { grid-template-columns: 1fr; gap: 1rem; }
+      .catalog-card__image { aspect-ratio: 4 / 3; }
+      .catalog-card__title { font-size: 0.9375rem; }
+      .catalog-card__desc { font-size: 0.75rem; margin-bottom: 0.75rem; }
+
+      .diffs__grid { gap: 0.875rem; }
+      .diff-card { padding: 1.75rem 1.25rem; }
+      .diff-card__title { font-size: 1.125rem; }
+
+      .testimonials__grid { grid-template-columns: 1fr; gap: 0.875rem; }
+      .testimonial-card { padding: 1.75rem 1.25rem; }
+
+      .numbers__grid { grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+      .numbers__value { font-size: 2rem; }
+      .numbers__value small { font-size: 1.125rem; }
+      .numbers__label { font-size: 0.8125rem; }
+
+      .location__grid { gap: 1.25rem; }
+      .location__map { height: 220px; }
+      .location__list { gap: 1.25rem; margin: 1.5rem 0 2rem; }
+
+      .cta-final { padding: 4rem 0; }
+      .cta-final__title { font-size: clamp(1.5rem, 8vw, 2rem); }
+      .cta-final__desc { font-size: 0.9375rem; margin-bottom: 2rem; }
+      .cta-final__actions { flex-direction: column; align-items: stretch; }
+      .cta-final__btn { justify-content: center; }
+      .cta-final__btn-outline { justify-content: center; text-align: center; }
+
+      .faq__button { font-size: 0.875rem; padding: 1.125rem 0; }
+      .faq__content { font-size: 0.875rem; }
+
+      .footer { padding: 3rem 0 1.5rem; }
+      .footer__grid { grid-template-columns: 1fr; gap: 1.5rem; }
+
+      .wa-float { width: 48px; height: 48px; bottom: 1.25rem; right: 1.25rem; }
+      .wa-float svg { width: 22px; height: 22px; }
+
+      .carousel__slide { max-height: 70vh; }
+      .carousel__btn { width: 36px; height: 36px; }
+      .carousel__btn svg { width: 18px; height: 18px; }
+      .carousel__btn--prev { left: 0.5rem; }
+      .carousel__btn--next { right: 0.5rem; }
+      .carousel__dots { padding-top: 1rem; }
+    }
+
+    /* ===============================================================
+       RESPONSIVIDADE — Mobile pequeno (420px)
+       =============================================================== */
+    @media (max-width: 420px) {
+      .container { padding: 0 0.875rem; }
+
+      .hero__media { grid-template-columns: 1fr; gap: 0.75rem; }
+      .hero__media-item { aspect-ratio: 4 / 3; }
+      .hero { padding: 5rem 0 1.5rem; }
+      .hero__title { font-size: clamp(1.35rem, 8vw, 1.6rem); }
+      .hero__desc { font-size: 0.8125rem; margin: 0.625rem 0 1.25rem; }
+
+      .section { padding: 2.5rem 0; }
+      .section__title { font-size: clamp(1.25rem, 6vw, 1.5rem); }
+      .section__sub { font-size: 0.8125rem; }
+
+      .category-block__title { font-size: 1.125rem; }
+      .category-block__overlay { padding: 1rem; }
+
+      .catalog-card__title { font-size: 0.875rem; }
+
+      .diff-card { padding: 1.5rem 1rem; }
+
+      .numbers__value { font-size: 1.625rem; }
+      .numbers__value small { font-size: 1rem; }
+
+      .carousel__slide { max-height: 65vh; }
+      .carousel__btn { width: 32px; height: 32px; }
+      .carousel__btn svg { width: 16px; height: 16px; }
+      .carousel__btn--prev { left: 0.375rem; }
+      .carousel__btn--next { right: 0.375rem; }
+
+      .cta-final__title { font-size: clamp(1.3rem, 7vw, 1.6rem); }
+
+      .footer__grid { gap: 1.25rem; }
+    }
+
+    /* ===============================================================
+       RESPONSIVIDADE — Mobile extra pequeno (350px)
+       =============================================================== */
+    @media (max-width: 350px) {
+      .container { padding: 0 0.75rem; }
+      .hero__title { font-size: clamp(1.15rem, 7vw, 1.35rem); }
+      .section { padding: 2rem 0; }
+      .section__title { font-size: clamp(1.1rem, 5.5vw, 1.25rem); }
+      .carousel__slide { max-height: 55vh; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- WHATSAPP FLUTUANTE (vermelho, sem verde) -->
+  <a href="https://wa.me/553135310000?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20produtos%20da%20Formigueiro%20em%20Betim."
+     class="wa-float"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Falar conosco via WhatsApp">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H6l3-3A8.5 8.5 0 1 1 21 11.5z"/>
+      <path d="M9 9h.01"/><path d="M12 9h.01"/><path d="M15 9h.01"/>
+    </svg>
+  </a>
+
+  <!-- =============================================================
+  HEADER
+  ============================================================= -->
+  <header class="header" id="header" role="banner">
+    <div class="container header__inner">
+      <a href="#" class="header__logo" aria-label="Formigueiro — Página Inicial">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <ellipse cx="16" cy="14" rx="5" ry="3"/>
+          <circle cx="10" cy="10.5" r="2.8"/>
+          <circle cx="6" cy="7" r="2.2"/>
+          <path d="M4.5 5.5 2 3"/>
+          <path d="M7 5 8 2.5"/>
+          <path d="M8 11 5 13"/>
+          <path d="M12 12.5 12 15.5"/>
+          <path d="M15.5 12 18 14"/>
+          <path d="M8.5 8.5 5.5 7"/>
+          <path d="M11.5 8.5 12.5 6"/>
+          <path d="M14.5 9 17.5 7.5"/>
+        </svg>
+        Formigueiro<span>.</span>
+      </a>
+
+      <button class="hamburger" id="menuToggle" aria-expanded="false" aria-label="Abrir Menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="header__nav" id="mainNav" role="navigation" aria-label="Navegação Principal">
+        <a href="#categorias">Categorias</a>
+        <a href="#produtos">Destaques</a>
+        <a href="#localizacao">Localização</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://wa.me/553135310000?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Formigueiro."
+           class="header__cta"
+           target="_blank"
+           rel="noopener noreferrer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H6l3-3A8.5 8.5 0 1 1 21 11.5z"/></svg>
+          WhatsApp
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =============================================================
+    HERO — Impacto total
+    ============================================================= -->
+    <section class="hero" aria-label="Apresentação Formigueiro Betim">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <span class="hero__tag">Betim · Minas Gerais</span>
+
+          <h1 class="hero__title">
+            Mais de 2.000 itens<br>
+            em embalagens, doces<br>
+            <em>e artigos para festas.</em>
+          </h1>
+
+          <p class="hero__desc">
+            A loja mais completa de Betim para embalar suas criações, abastecer seu comércio ou transformar sua celebração. Qualidade superior, pronta entrega e preço justo.
+          </p>
+
+          <div class="hero__actions">
+            <a href="https://wa.me/553135310000?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20um%20pedido%20na%20Formigueiro."
+               class="hero__btn-primary"
+               target="_blank"
+               rel="noopener noreferrer">
+              Falar no WhatsApp
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#localizacao" class="hero__btn-secondary">
+              Ver localização
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__media">
+          <div class="hero__media-item">
+            <img src="confeitaria2.jpg" alt="Produtos de confeitaria e decoração na Formigueiro" loading="lazy">
+          </div>
+          <div class="hero__media-item">
+            <img src="festa.jpg" alt="Artigos para festa, balões e decoração na Formigueiro em Betim" loading="lazy">
+          </div>
+          <div class="hero__media-item">
+            <img src="cesta3.jpg" alt="Caixas decorativas e embalagens especiais na Formigueiro" loading="lazy">
+          </div>
+          <div class="hero__media-item">
+            <img src="insumo.jpg" alt="Insumos e coberturas para confeitaria na Formigueiro" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS BAR -->
+    <div class="hero-stats">
+      <div class="container hero-stats__grid">
+        <div class="hero-stats__item">
+          <div class="hero-stats__value">+2.000</div>
+          <div class="hero-stats__label">Itens em estoque</div>
+        </div>
+        <div class="hero-stats__item">
+          <div class="hero-stats__value">15+</div>
+          <div class="hero-stats__label">Anos de tradição</div>
+        </div>
+        <div class="hero-stats__item">
+          <div class="hero-stats__value">Atacado</div>
+          <div class="hero-stats__label">&amp; Varejo direto</div>
+        </div>
+        <div class="hero-stats__item">
+          <div class="hero-stats__value">Betim</div>
+          <div class="hero-stats__label">Loja física no centro</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- =============================================================
+    CATEGORIAS — Blocos visuais
+    ============================================================= -->
+    <section class="section section--white section--defer" id="categorias" aria-labelledby="cat-heading">
+      <div class="container">
+        <span class="section__label">Catálogo</span>
+        <h2 class="section__title" id="cat-heading">Tudo organizado<br>por segmento.</h2>
+        <p class="section__sub">Três segmentos completos para você encontrar exatamente o que precisa.</p>
+
+        <div class="categories__grid">
+          <article class="category-block">
+            <img src="embalagem1.jpg" alt="Variedade de embalagens, caixas e sacolas na Formigueiro" loading="lazy">
+            <div class="category-block__overlay">
+              <span class="category-block__number">01</span>
+              <h3 class="category-block__title">Embalagens &amp; Sacolas</h3>
+              <p class="category-block__desc">Caixas para presente, sacolas kraft, fitas e papéis especiais.</p>
+            </div>
+          </article>
+
+          <article class="category-block">
+            <img src="confeitaria.jpg" alt="Produtos de confeitaria, corantes, formas e utensílios" loading="lazy">
+            <div class="category-block__overlay">
+              <span class="category-block__number">02</span>
+              <h3 class="category-block__title">Confeitaria</h3>
+              <p class="category-block__desc">Formas, bicos de confeitar, corantes, coberturas e chantilly.</p>
+            </div>
+          </article>
+
+          <article class="category-block">
+            <img src="cesta.jpg" alt="Doces, confeitos e chocolates na Formigueiro" loading="lazy">
+            <div class="category-block__overlay">
+              <span class="category-block__number">03</span>
+              <h3 class="category-block__title">Doces &amp; Confeitos</h3>
+              <p class="category-block__desc">Chocolates, confeitos coloridos, guloseimas e recheios prontos.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================================
+    PRODUTOS EM DESTAQUE — Estilo catálogo
+    ============================================================= -->
+    <section class="section section--off-white section--defer" id="produtos" aria-labelledby="prod-heading">
+      <div class="container">
+        <span class="section__label">Destaques</span>
+        <h2 class="section__title" id="prod-heading">Os mais procurados<br>em Betim.</h2>
+        <p class="section__sub">Linhas que nossos clientes mais pedem — qualidade e variedade em cada categoria.</p>
+
+        <div class="products__grid">
+          <article class="catalog-card">
+            <div class="catalog-card__image">
+              <span class="catalog-card__tag">Confeitaria</span>
+              <img src="cesta3.jpg" alt="Caixas para Bolo com Visor na Formigueiro" loading="lazy">
+            </div>
+            <div class="catalog-card__body">
+              <h3 class="catalog-card__title">Caixas para Bolo com Visor</h3>
+              <p class="catalog-card__desc">Estrutura firme e visor transparente para transporte seguro dos seus doces.</p>
+              <a href="https://wa.me/553135310000?text=Orcamento%20Caixas%20para%20Bolo" class="catalog-card__action" target="_blank" rel="noopener">
+                Consultar <span>→</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="catalog-card">
+            <div class="catalog-card__image">
+              <span class="catalog-card__tag">Insumos</span>
+              <img src="insumo.jpg" alt="Chocolates, coberturas e insumos para confeitaria na Formigueiro" loading="lazy">
+            </div>
+            <div class="catalog-card__body">
+              <h3 class="catalog-card__title">Chocolates &amp; Coberturas</h3>
+              <p class="catalog-card__desc">Marcas líderes em confeitaria profissional com preço justo no atacado.</p>
+              <a href="https://wa.me/553135310000?text=Orcamento%20Chocolates" class="catalog-card__action" target="_blank" rel="noopener">
+                Consultar <span>→</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="catalog-card">
+            <div class="catalog-card__image">
+              <span class="catalog-card__tag">Festas</span>
+              <img src="cesta2.jpg" alt="Kits temáticos, balões e artigos para festa na Formigueiro" loading="lazy">
+            </div>
+            <div class="catalog-card__body">
+              <h3 class="catalog-card__title">Kits Temáticos &amp; Balões</h3>
+              <p class="catalog-card__desc">Balões premium, suportes, velas decorativas e descartáveis combinados.</p>
+              <a href="https://wa.me/553135310000?text=Orcamento%20Kits%20de%20Festa" class="catalog-card__action" target="_blank" rel="noopener">
+                Consultar <span>→</span>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div style="text-align: center; margin-top: 3rem;">
+          <a href="https://wa.me/553135310000?text=Quero%20ver%20o%20catalogo%20completo" class="btn-outline-red" target="_blank" rel="noopener">
+            Ver Catálogo Completo →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================================
+    GALERIA — Fotos reais da loja
+    ============================================================= -->
+    <section class="section section--white section--defer" aria-labelledby="gal-heading">
+      <div class="container">
+        <span class="section__label">Galeria</span>
+        <h2 class="section__title" id="gal-heading">Nossa loja em fotos.</h2>
+        <p class="section__sub">Espaço organizado, variedade de produtos e a estrutura que você encontra na Formigueiro.</p>
+
+        <div class="carousel" id="galeriaCarousel" role="region" aria-label="Galeria de fotos da loja Formigueiro">
+          <div class="carousel__viewport">
+            <div class="carousel__track" id="carouselTrack">
+              <div class="carousel__slide"><img src="embalagem.jpg" alt="Embalagens, sacolas e caixas para presente na Formigueiro" loading="lazy"></div>
+              <div class="carousel__slide"><img src="embalagem1.jpg" alt="Variedade de embalagens e produtos organizados na loja" loading="lazy"></div>
+              <div class="carousel__slide"><img src="confeitaria.jpg" alt="Produtos de confeitaria e utensílios na Formigueiro" loading="lazy"></div>
+              <div class="carousel__slide"><img src="confeitaria2.jpg" alt="Materiais para confeitaria profissional em Betim" loading="lazy"></div>
+              <div class="carousel__slide"><img src="festa.jpg" alt="Artigos para festa, balões e decoração na Formigueiro" loading="lazy"></div>
+              <div class="carousel__slide"><img src="cesta.jpg" alt="Cestas e embalagens para presente na loja Formigueiro" loading="lazy"></div>
+              <div class="carousel__slide"><img src="cesta2.jpg" alt="Kits temáticos e produtos decorados na Formigueiro" loading="lazy"></div>
+              <div class="carousel__slide"><img src="cesta3.jpg" alt="Caixas decorativas e embalagens especiais em Betim" loading="lazy"></div>
+              <div class="carousel__slide"><img src="insumo.jpg" alt="Insumos e coberturas para confeitaria na Formigueiro" loading="lazy"></div>
+              <div class="carousel__slide"><img src="unnamed%20(7).jpg" alt="Prateleiras organizadas da loja Formigueiro em Betim" loading="lazy"></div>
+            </div>
+          </div>
+
+          <button class="carousel__btn carousel__btn--prev" aria-label="Foto anterior">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+          <button class="carousel__btn carousel__btn--next" aria-label="Próxima foto">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
+
+          <div class="carousel__dots" id="carouselDots" role="tablist"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================================
+    NÚMEROS — Barra de confiança
+    ============================================================= -->
+    <section class="numbers" aria-label="Números da Formigueiro">
+      <div class="container numbers__grid">
+        <div>
+          <div class="numbers__value">+2.000</div>
+          <div class="numbers__label">Itens a pronta entrega</div>
+        </div>
+        <div>
+          <div class="numbers__value">15<small>+</small></div>
+          <div class="numbers__label">Anos em Betim</div>
+        </div>
+        <div>
+          <div class="numbers__value">+500</div>
+          <div class="numbers__label">Clientes ativos</div>
+        </div>
+        <div>
+          <div class="numbers__value">Atacado</div>
+          <div class="numbers__label">&amp; Varejo direto</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================================
+    DIFERENCIAIS
+    ============================================================= -->
+    <section class="section section--white section--defer" id="diferenciais" aria-labelledby="diff-heading">
+      <div class="container">
+        <span class="section__label">Por que a Formigueiro</span>
+        <h2 class="section__title" id="diff-heading">O padrão que seu negócio<br>merece.</h2>
+        <p class="section__sub">Mais que uma loja — uma parceira com expertise para ajudar você a escolher a solução certa.</p>
+
+        <div class="diffs__grid">
+          <div class="diff-card">
+            <div class="diff-card__num">01 / VARIEDADE</div>
+            <h3 class="diff-card__title">Variedade Incomparável</h3>
+            <p class="diff-card__desc">Mais de 2.000 itens a pronta entrega. Você resolve tudo em um único lugar em Betim, sem precisar sair correndo entre lojas.</p>
+            <svg class="diff-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="16" cy="14" rx="5" ry="3"/><circle cx="10" cy="10.5" r="2.8"/><circle cx="6" cy="7" r="2.2"/></svg>
+          </div>
+
+          <div class="diff-card">
+            <div class="diff-card__num">02 / ATENDIMENTO</div>
+            <h3 class="diff-card__title">Consultivo Especializado</h3>
+            <p class="diff-card__desc">Equipe treinada para orientar a escolha correta da embalagem para o seu produto específico, evitando desperdício e garantindo resultado.</p>
+            <svg class="diff-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="16" cy="14" rx="5" ry="3"/><circle cx="10" cy="10.5" r="2.8"/><circle cx="6" cy="7" r="2.2"/></svg>
+          </div>
+
+          <div class="diff-card">
+            <div class="diff-card__num">03 / ECONOMIA</div>
+            <h3 class="diff-card__title">Preço Justo &amp; Atacado</h3>
+            <p class="diff-card__desc">Tabelas diferenciadas para compra em lote. Sua margem de lucro começa aqui, com condições especiais para empresas e revendedores.</p>
+            <svg class="diff-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="16" cy="14" rx="5" ry="3"/><circle cx="10" cy="10.5" r="2.8"/><circle cx="6" cy="7" r="2.2"/></svg>
+          </div>
+
+          <div class="diff-card">
+            <div class="diff-card__num">04 / CONFIABILIDADE</div>
+            <h3 class="diff-card__title">Pronta Entrega Local</h3>
+            <p class="diff-card__desc">Estoque local confiável. Sem espera de frete, sem surpresas de falta de material. O que você precisa está aqui, no centro de Betim.</p>
+            <svg class="diff-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="16" cy="14" rx="5" ry="3"/><circle cx="10" cy="10.5" r="2.8"/><circle cx="6" cy="7" r="2.2"/></svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================================
+    DEPOIMENTOS
+    ============================================================= -->
+    <section class="section section--light-red section--defer" aria-labelledby="test-heading">
+      <div class="container">
+        <span class="section__label">Reconhecimento</span>
+        <h2 class="section__title" id="test-heading">O que dizem quem<br>compra aqui.</h2>
+
+        <div class="testimonials__grid">
+          <div class="testimonial-card">
+            <p class="testimonial-card__quote">A Formigueiro transformou a apresentação dos meus bolos. As caixas com visor dão um toque profissional imbatível e o estoque deles nunca falha.</p>
+            <div>
+              <div class="testimonial-card__author">Mariana Siqueira</div>
+              <div class="testimonial-card__role">Ateliê dos Doces — Betim / MG</div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <p class="testimonial-card__quote">Compro embalagens para delivery há mais de 3 anos. Preço competitivo no atacado e atendimento rápido direto no balcão.</p>
+            <div>
+              <div class="testimonial-card__author">Roberto Mendes</div>
+              <div class="testimonial-card__role">Restaurante Sabor &amp; Cia — Betim / MG</div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <p class="testimonial-card__quote">Encontro desde artigos de confeitaria até balões premium em um só lugar. Loja extremamente organizada, atendimento nota mil.</p>
+            <div>
+              <div class="testimonial-card__author">Camila Oliveira</div>
+              <div class="testimonial-card__role">Organizadora de Eventos — Betim / MG</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================================
+    LOCALIZAÇÃO
+    ============================================================= -->
+    <section class="section section--white section--defer" id="localizacao" aria-labelledby="loc-heading">
+      <div class="container">
+        <span class="section__label">Visite a Loja</span>
+        <h2 class="section__title" id="loc-heading">No centro de Betim,<br>de fácil acesso.</h2>
+
+        <div class="location__grid">
+          <div>
+            <div class="location__list">
+              <div class="location__item">
+                <div class="location__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <div>
+                  <div class="location__item-title">Endereço</div>
+                  <div class="location__item-text">Av. Governador Valadares, 450 — Centro<br>Betim — MG, 32600-000</div>
+                </div>
+              </div>
+
+              <div class="location__item">
+                <div class="location__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                </div>
+                <div>
+                  <div class="location__item-title">Horário</div>
+                  <div class="location__item-text">Seg a Sex: 08h — 18h30<br>Sábado: 08h — 14h</div>
+                </div>
+              </div>
+
+              <div class="location__item">
+                <div class="location__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <div>
+                  <div class="location__item-title">Contato</div>
+                  <div class="location__item-text">(31) 3531-0000<br>WhatsApp: (31) 98888-0000</div>
+                </div>
+              </div>
+            </div>
+
+            <a href="https://maps.google.com/?q=Av.+Governador+Valadares+450+Betim+MG" target="_blank" rel="noopener" class="btn-outline-red">
+              Abrir no Google Maps →
+            </a>
+          </div>
+
+          <div class="location__map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3749.6874837482!2d-44.1983!3d-19.9678!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTnCsDU4JzA0LjEiUyA0NMKwMTEnNTMuOSJX!5e0!3m2!1spt-BR!2sbr!4v1600000000000!5m2!1spt-BR!2sbr"
+                    title="Mapa da Loja Formigueiro em Betim"
+                    loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================================
+    FAQ
+    ============================================================= -->
+    <section class="section section--off-white section--defer" id="faq" aria-labelledby="faq-heading">
+      <div class="container" style="max-width: 800px;">
+        <span class="section__label">Dúvidas</span>
+        <h2 class="section__title" id="faq-heading">Perguntas frequentes.</h2>
+
+        <div class="faq__list">
+          <details class="faq__item">
+            <summary class="faq__button">
+              <span>Vocês vendem para pessoas físicas ou só empresas?</span>
+              <span class="faq__icon">+</span>
+            </summary>
+            <div class="faq__content">Atendemos tanto consumidor final (varejo) quanto empresas, confeitarias e restaurantes (atacado). Não há valor mínimo de compra na loja física.</div>
+          </details>
+
+          <details class="faq__item">
+            <summary class="faq__button">
+              <span>Tem desconto para compras no atacado?</span>
+              <span class="faq__icon">+</span>
+            </summary>
+            <div class="faq__content">Sim! Temos condições especiais e preços diferenciados para pacotes fechados e compras em lote. Fale conosco pelo WhatsApp para cotar.</div>
+          </details>
+
+          <details class="faq__item">
+            <summary class="faq__button">
+              <span>Fazem entregas em Betim e região?</span>
+              <span class="faq__icon">+</span>
+            </summary>
+            <div class="faq__content">Sim, realizamos entregas programadas em Betim, Contagem, Ibirité e região metropolitana. Consulte taxas e prazos para seu bairro via WhatsApp.</div>
+          </details>
+
+          <details class="faq__item">
+            <summary class="faq__button">
+              <span>Quais formas de pagamento aceitam?</span>
+              <span class="faq__icon">+</span>
+            </summary>
+            <div class="faq__content">Aceitamos PIX, cartões de crédito e débito de todas as bandeiras, dinheiro e faturamento para empresas parceiras (mediante cadastro).</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================================
+    CTA FINAL
+    ============================================================= -->
+    <section class="cta-final" aria-labelledby="cta-heading">
+      <div class="container cta-final__inner">
+        <h2 class="cta-final__title" id="cta-heading">Pronto para abastecer seu negócio ou organizar sua festa?</h2>
+        <p class="cta-final__desc">Visite nossa loja no centro de Betim ou envie sua lista pelo WhatsApp para atendimento imediato.</p>
+        <div class="cta-final__actions">
+          <a href="https://wa.me/553135310000?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20um%20orcamento."
+             class="cta-final__btn"
+             target="_blank"
+             rel="noopener noreferrer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H6l3-3A8.5 8.5 0 1 1 21 11.5z"/></svg>
+            Falar no WhatsApp
+          </a>
+          <a href="#localizacao" class="cta-final__btn-outline">
+            Como Chegar
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =============================================================
+  FOOTER
+  ============================================================= -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <ellipse cx="16" cy="14" rx="5" ry="3"/>
+              <circle cx="10" cy="10.5" r="2.8"/>
+              <circle cx="6" cy="7" r="2.2"/>
+              <path d="M4.5 5.5 2 3"/><path d="M7 5 8 2.5"/>
+              <path d="M8 11 5 13"/><path d="M12 12.5 12 15.5"/>
+              <path d="M15.5 12 18 14"/><path d="M8.5 8.5 5.5 7"/>
+              <path d="M11.5 8.5 12.5 6"/><path d="M14.5 9 17.5 7.5"/>
+            </svg>
+            Formigueiro<span>.</span>
+          </div>
+          <p class="footer__desc">A loja mais completa de embalagens, confeitaria, doces e artigos para festas de Betim — MG.</p>
+        </div>
+
+        <div>
+          <div class="footer__heading">Navegação</div>
+          <ul class="footer__links">
+            <li><a href="#categorias">Categorias</a></li>
+            <li><a href="#produtos">Destaques</a></li>
+            <li><a href="#diferenciais">Diferenciais</a></li>
+            <li><a href="#localizacao">Localização</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer__heading">Categorias</div>
+          <ul class="footer__links">
+            <li><a href="#categorias">Embalagens</a></li>
+            <li><a href="#categorias">Confeitaria</a></li>
+            <li><a href="#categorias">Delivery</a></li>
+            <li><a href="#categorias">Doces &amp; Confeitos</a></li>
+            <li><a href="#categorias">Festas</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer__heading">Atendimento</div>
+          <p style="margin-bottom: 0.4rem; color: #fff; font-weight: 600;">(31) 3531-0000</p>
+          <p style="margin-bottom: 0.4rem;">WhatsApp: (31) 98888-0000</p>
+          <p>Av. Gov. Valadares, 450<br>Centro — Betim / MG</p>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>&copy; 2026 Formigueiro Embalagens e Festas. Todos os direitos reservados.</span>
+        <span>Betim — Minas Gerais</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =============================================================
+  JAVASCRIPT
+  ============================================================= -->
+  <script>
+  (function() {
+    'use strict';
+
+    /* HEADER SCROLL */
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('header--scrolled', window.scrollY > 40);
+    }, { passive: true });
+
+    /* MENU MOBILE */
+    const toggle = document.getElementById('menuToggle');
+    const nav = document.getElementById('mainNav');
+    if (toggle && nav) {
+      toggle.addEventListener('click', () => {
+        const expanded = toggle.getAttribute('aria-expanded') === 'true';
+        toggle.setAttribute('aria-expanded', !expanded);
+        nav.style.display = expanded ? 'none' : 'flex';
+        if (!expanded) {
+          nav.style.flexDirection = 'column';
+          nav.style.position = 'absolute';
+          nav.style.top = '100%';
+          nav.style.left = '0';
+          nav.style.width = '100%';
+          nav.style.backgroundColor = '#C8102E';
+          nav.style.padding = '1.5rem 2rem';
+          nav.style.borderBottom = '1px solid rgba(255,255,255,0.15)';
+        }
+      });
+    }
+
+    /* CARROSSEL DA GALERIA */
+    const carousel = document.getElementById('galeriaCarousel');
+    if (carousel) {
+      const track = document.getElementById('carouselTrack');
+      const slides = track.querySelectorAll('.carousel__slide');
+      const dotsContainer = document.getElementById('carouselDots');
+      const prevBtn = carousel.querySelector('.carousel__btn--prev');
+      const nextBtn = carousel.querySelector('.carousel__btn--next');
+      const totalSlides = slides.length;
+      let currentSlide = 0;
+      let autoplayId = null;
+      let isTransitioning = false;
+
+      // Gera dots
+      for (let i = 0; i < totalSlides; i++) {
+        const dot = document.createElement('button');
+        dot.className = 'carousel__dot' + (i === 0 ? ' is-active' : '');
+        dot.setAttribute('role', 'tab');
+        dot.setAttribute('aria-selected', i === 0 ? 'true' : 'false');
+        dot.setAttribute('aria-label', 'Foto ' + (i + 1));
+        dot.addEventListener('click', function() { goToSlide(i); });
+        dotsContainer.appendChild(dot);
+      }
+
+      function goToSlide(index) {
+        if (isTransitioning) return;
+        if (index < 0) index = totalSlides - 1;
+        if (index >= totalSlides) index = 0;
+        isTransitioning = true;
+        currentSlide = index;
+
+        // Posiciona o track (gap dinâmico lido do CSS)
+        const gap = parseFloat(window.getComputedStyle(track).gap) || 0;
+        const slideWidth = slides[0].offsetWidth + gap;
+        const offset = (carousel.offsetWidth - slideWidth) / 2 - index * slideWidth;
+        track.style.transform = 'translateX(' + offset + 'px)';
+
+        // Atualiza opacidade dos slides
+        slides.forEach(function(s, i) {
+          s.classList.toggle('is-center', i === currentSlide);
+        });
+
+        // Atualiza dots
+        const dots = dotsContainer.querySelectorAll('.carousel__dot');
+        dots.forEach(function(d, i) {
+          d.classList.toggle('is-active', i === currentSlide);
+          d.setAttribute('aria-selected', i === currentSlide ? 'true' : 'false');
+        });
+
+        setTimeout(function() { isTransitioning = false; }, 500);
+      }
+
+      function nextSlide() { goToSlide(currentSlide + 1); restartAutoplay(); }
+      function prevSlide() { goToSlide(currentSlide - 1); restartAutoplay(); }
+
+      function startAutoplay() {
+        stopAutoplay();
+        autoplayId = setInterval(nextSlide, 5000);
+      }
+
+      function stopAutoplay() {
+        if (autoplayId) { clearInterval(autoplayId); autoplayId = null; }
+      }
+
+      function restartAutoplay() {
+        stopAutoplay();
+        startAutoplay();
+      }
+
+      // Eventos
+      prevBtn.addEventListener('click', prevSlide);
+      nextBtn.addEventListener('click', nextSlide);
+      carousel.addEventListener('mouseenter', stopAutoplay);
+      carousel.addEventListener('mouseleave', startAutoplay);
+
+      // Teclado
+      carousel.setAttribute('tabindex', '0');
+      carousel.addEventListener('keydown', function(e) {
+        if (e.key === 'ArrowLeft') { prevSlide(); e.preventDefault(); }
+        if (e.key === 'ArrowRight') { nextSlide(); e.preventDefault(); }
+      });
+
+      // Touch / Swipe
+      (function() {
+        var sx = 0, sy = 0, dx = 0, dy = 0, swiping = false;
+        carousel.addEventListener('touchstart', function(e) {
+          sx = e.changedTouches[0].screenX;
+          sy = e.changedTouches[0].screenY;
+          dx = 0; dy = 0; swiping = false;
+        }, { passive: true });
+        carousel.addEventListener('touchmove', function(e) {
+          dx = e.changedTouches[0].screenX - sx;
+          dy = e.changedTouches[0].screenY - sy;
+          if (Math.abs(dx) > Math.abs(dy) && Math.abs(dx) > 12) {
+            swiping = true;
+            e.preventDefault();
+          }
+        }, { passive: false });
+        carousel.addEventListener('touchend', function(e) {
+          if (!swiping) return;
+          var dx2 = e.changedTouches[0].screenX - sx;
+          if (Math.abs(dx2) > 50) {
+            if (dx2 > 0) { prevSlide(); }
+            else { nextSlide(); }
+          }
+        }, { passive: true });
+      })();
+
+      // Inicia
+      goToSlide(0);
+      startAutoplay();
+
+      // Recalcula no resize
+      var resizeTimer;
+      window.addEventListener('resize', function() {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(function() { goToSlide(currentSlide); }, 150);
+      });
+    }
+  })();
+  </script>
+</body>
+</html>
